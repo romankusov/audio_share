@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:pp="http://schemas.android.com/tools">
+
+    <Button
+        android:layout_width="200dp"
+        android:layout_height="69dp"
+        android:text="first"
+        />
+
+    <Button
+        android:layout_width="200dp"
+        android:layout_height="69dp"
+        android:text="second"
+        />
+
+    <Button
+        android:layout_width="200dp"
+        android:layout_height="69dp"
+        android:text="third"
+        />
+
+</FrameLayout>

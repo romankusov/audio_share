@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- App colors -->
+    <color name="bg_dark">#0A0A0A</color>
+    <color name="bg_card">#1A1A1A</color>
+    <color name="bg_card_light">#282828</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_muted">#666666</color>
+    <color name="accent_red">#FF3B30</color>
+    <color name="accent_green">#34C759</color>
+    <color name="accent_orange">#FF9500</color>
+    <color name="tab_inactive">#666666</color>
+    <color name="gradient_start">#1A0A0A</color>
+    <color name="gradient_end">#0A0A1A</color>
+</resources>
